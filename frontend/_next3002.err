@@ -1,0 +1,196 @@
+npm warn Unknown env config "devdir". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+[browser] A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+https://react.dev/link/hydration-mismatch
+
+  ...
+    <LoadingBoundary name="/" loading={null}>
+      <HTTPAccessFallbackBoundary notFound={{...}} forbidden={undefined} unauthorized={undefined}>
+        <HTTPAccessFallbackErrorBoundary pathname="/" notFound={{...}} forbidden={undefined} unauthorized={undefined} ...>
+          <RedirectBoundary>
+            <RedirectErrorBoundary router={{...}}>
+              <InnerLayoutRouter url="/" tree={[...]} params={{}} renderTree={{...}} segmentPath={[...]} ...>
+                <SegmentViewNode type="page" pagePath="page.tsx">
+                  <SegmentTrieNode>
+                  <ClientPageRoot Component={function CommandCenterPage} serverProvidedParams={null}>
+                    <CommandCenterPage params={Promise} searchParams={Promise}>
+                      <div className="flex h-scr...">
+                        <ROIScorecard status="NOMINAL" zones={[...]} roi={null} projectedRoi={null} snapshot={{}} ...>
+                          <header className="shrink-0 b...">
+                            <div className="mb-3 flex ...">
+                              <div className="flex items...">
+                                <div>
+                                <div>
+                                  <h1
+                                    className="text-sm font-bold uppercase tracking-[0.22em] text-slate-100"
+-                                   data-cursor-ref="e5"
+                                  >
++                                   Dubai Urban Command Center
+                                  <p
+                                    className="text-[10px] uppercase tracking-[0.2em] text-slate-500"
+-                                   data-cursor-ref="e6"
+                                  >
+                              ...
+                            <div className="grid grid-...">
+                              <Tile>
+                              <Tile>
+                              <Tile>
+                              <Tile className="flex flex-...">
+                                <div className="relative r...">
+                                  <Label>
+                                  <button
+                                    type="button"
+                                    onClick={undefined}
+                                    disabled={true}
+                                    className="inline-flex w-fit items-center gap-2 rounded-full border px-3 py-1.5 te..."
+-                                   data-cursor-ref="e0"
+                                  >
+                                  ...
+                        <main>
+                        <DemoControlBar busy={null} error={null} onClearError={function clearError} ...>
+                          <div className="pointer-ev...">
+                            <div className="pointer-ev...">
+                              <button
+                                type="button"
+                                onClick={function onTrigger}
+                                disabled={false}
+                                className="group flex items-center gap-2 rounded-xl border px-4 py-2.5 text-xs font-bo..."
+-                               data-cursor-ref="e1"
+                              >
+                              <button
+                                type="button"
+                                onClick={function verify}
+                                disabled={false}
+                                className="group flex items-center gap-2 rounded-xl border px-4 py-2.5 text-xs font-bo..."
+-                               data-cursor-ref="e2"
+                              >
+                              <button
+                                type="button"
+                                onClick={function onReset}
+                                disabled={false}
+                                className="group flex items-center gap-2 rounded-xl border px-4 py-2.5 text-xs font-bo..."
+-                               data-cursor-ref="e3"
+                              >
+                        ...
+                ...
+              ...
+ 
+[browser] A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+https://react.dev/link/hydration-mismatch
+
+  ...
+    <LoadingBoundary name="/" loading={null}>
+      <HTTPAccessFallbackBoundary notFound={{...}} forbidden={undefined} unauthorized={undefined}>
+        <HTTPAccessFallbackErrorBoundary pathname="/" notFound={{...}} forbidden={undefined} unauthorized={undefined} ...>
+          <RedirectBoundary>
+            <RedirectErrorBoundary router={{...}}>
+              <InnerLayoutRouter url="/" tree={[...]} params={{}} renderTree={{...}} segmentPath={[...]} ...>
+                <SegmentViewNode type="page" pagePath="page.tsx">
+                  <SegmentTrieNode>
+                  <ClientPageRoot Component={function CommandCenterPage} serverProvidedParams={null}>
+                    <CommandCenterPage params={Promise} searchParams={Promise}>
+                      <div className="flex h-scr...">
+                        <ROIScorecard>
+                        <main className="grid min-h...">
+                          <section>
+                          <ReceiptStream receipts={[...]} verification={{}} threadId={null} status="NOMINAL">
+                            <aside className="flex h-ful...">
+                              <div className="shrink-0 b...">
+                                <div className="flex items...">
+                                  <div>
+                                  <button
+                                    type="button"
+                                    onClick={function onClick}
+                                    disabled={true}
+                                    title="No receipts to export yet"
+                                    className="inline-flex shrink-0 items-center gap-1.5 rounded-md border px-2.5 py-1..."
+-                                   data-cursor-ref="e1"
+                                  >
+                                ...
+                              ...
+                        <DemoControlBar busy={null} error={null} onClearError={function clearError} ...>
+                          <div className="pointer-ev...">
+                            <div className="pointer-ev...">
+                              <button
+                                type="button"
+                                onClick={function onTrigger}
+                                disabled={false}
+                                className="group flex items-center gap-2 rounded-xl border px-4 py-2.5 text-xs font-bo..."
+-                               data-cursor-ref="e2"
+                              >
+                              <button
+                                type="button"
+                                onClick={function verify}
+                                disabled={false}
+                                className="group flex items-center gap-2 rounded-xl border px-4 py-2.5 text-xs font-bo..."
+-                               data-cursor-ref="e3"
+                              >
+                              <button
+                                type="button"
+                                onClick={function onReset}
+                                disabled={false}
+                                className="group flex items-center gap-2 rounded-xl border px-4 py-2.5 text-xs font-bo..."
+-                               data-cursor-ref="e4"
+                              >
+                        ...
+                ...
+              ...
+ 
+[browser] Uncaught ReferenceError: selected is not defined
+    at ModalBody (src/components/UAEPassModal.tsx:354:15)
+    at Set.forEach (<anonymous>)
+    at UAEPassModal (src/components/UAEPassModal.tsx:582:46)
+    at CommandCenterPage (src/app/page.tsx:56:7)
+  352 |     }
+  353 |     return body;
+> 354 |   }, [levers, selected, values]);
+      |               ^
+  355 |   const bodyKey = JSON.stringify(sliderBody);
+  356 |
+  357 |   // debounced (150 ms) live what-if on a copy of the simulator
+⚠ Fast Refresh had to perform a full reload due to a runtime error.
+[browser] Uncaught ReferenceError: selected is not defined
+    at <unknown> (src/components/UAEPassModal.tsx:394:61)
+    at Array.every (<anonymous>)
+    at ModalBody (src/components/UAEPassModal.tsx:394:33)
+    at UAEPassModal (src/components/UAEPassModal.tsx:604:10)
+    at CommandCenterPage (src/app/page.tsx:56:7)
+  392 |
+  393 |   const matchesProposal =
+> 394 |     levers.length > 0 && levers.every((l) => selected[l.key] && Math.abs(valueOf(l) - l.max) <= EPS);
+      |                                                             ^
+  395 |
+  396 |   const approve = () => {
+  397 |     if (count === 0) return;
+⚠ Fast Refresh had to perform a full reload due to a runtime error.
+[browser] Uncaught ReferenceError: selected is not defined
+    at <unknown> (src/components/UAEPassModal.tsx:486:28)
+    at Array.map (<anonymous>)
+    at ModalBody (src/components/UAEPassModal.tsx:482:23)
+    at UAEPassModal (src/components/UAEPassModal.tsx:606:10)
+    at CommandCenterPage (src/app/page.tsx:56:7)
+  484 |                   key={l.key}
+  485 |                   lever={l}
+> 486 |                   checked={selected[l.key]}
+      |                            ^
+  487 |                   value={valueOf(l)}
+  488 |                   projection={options?.subsets[l.key]}
+  489 |                   loading={optionsLoading}
+⚠ Fast Refresh had to perform a full reload due to a runtime error.

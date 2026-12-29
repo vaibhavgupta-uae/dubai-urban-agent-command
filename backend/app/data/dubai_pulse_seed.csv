@@ -1,0 +1,19 @@
+hour,zone_id,name,lat,lon,dewa_substation,dewa_capacity_mw,cooling_share_frac,dewa_load_pct,salik_gate,salik_gate_vph,salik_base_toll_aed,salik_congestion_pct,metro_station,metro_headway_min,metro_riders_per_hour,ambient_temp_c
+6,dubai_marina,Dubai Marina,25.0805,55.1403,DEWA 132/11kV Marina SS,220,0.62,52.0,Al Barsha,3800,6.0,30.0,Dubai Marina Station,5.0,2100,31.5
+9,dubai_marina,Dubai Marina,25.0805,55.1403,DEWA 132/11kV Marina SS,220,0.62,66.0,Al Barsha,6600,6.0,62.0,Dubai Marina Station,3.8,3900,35.0
+13,dubai_marina,Dubai Marina,25.0805,55.1403,DEWA 132/11kV Marina SS,220,0.62,70.0,Al Barsha,4300,4.0,44.0,Dubai Marina Station,5.0,2000,40.5
+17,dubai_marina,Dubai Marina,25.0805,55.1403,DEWA 132/11kV Marina SS,220,0.62,71.0,Al Barsha,6200,6.0,58.0,Dubai Marina Station,3.8,3400,39.0
+21,dubai_marina,Dubai Marina,25.0805,55.1403,DEWA 132/11kV Marina SS,220,0.62,62.0,Al Barsha,3500,4.0,36.0,Dubai Marina Station,5.5,2300,34.5
+23,dubai_marina,Dubai Marina,25.0805,55.1403,DEWA 132/11kV Marina SS,220,0.62,54.0,Al Barsha,1500,4.0,22.0,Dubai Marina Station,7.0,900,32.5
+6,business_bay,Business Bay,25.1850,55.2620,DEWA 132/11kV Business Bay SS,310,0.58,50.0,Business Bay Crossing,3600,6.0,26.0,Business Bay Station,5.0,2300,32.0
+9,business_bay,Business Bay,25.1850,55.2620,DEWA 132/11kV Business Bay SS,310,0.58,68.0,Business Bay Crossing,6900,6.0,70.0,Business Bay Station,3.5,4600,36.0
+13,business_bay,Business Bay,25.1850,55.2620,DEWA 132/11kV Business Bay SS,310,0.58,74.0,Business Bay Crossing,4800,4.0,52.0,Business Bay Station,4.5,2600,41.0
+17,business_bay,Business Bay,25.1850,55.2620,DEWA 132/11kV Business Bay SS,310,0.58,76.0,Business Bay Crossing,6500,6.0,66.0,Business Bay Station,3.5,4200,40.0
+21,business_bay,Business Bay,25.1850,55.2620,DEWA 132/11kV Business Bay SS,310,0.58,68.0,Business Bay Crossing,3900,4.0,44.0,Business Bay Station,5.0,2800,35.5
+23,business_bay,Business Bay,25.1850,55.2620,DEWA 132/11kV Business Bay SS,310,0.58,56.0,Business Bay Crossing,1700,4.0,24.0,Business Bay Station,7.0,1100,33.0
+6,downtown_dubai,Downtown Dubai,25.1972,55.2744,DEWA 132/11kV Downtown SS,380,0.60,54.0,Al Safa,3900,6.0,28.0,Burj Khalifa/Dubai Mall Station,5.0,2600,32.0
+9,downtown_dubai,Downtown Dubai,25.1972,55.2744,DEWA 132/11kV Downtown SS,380,0.60,70.0,Al Safa,7000,6.0,66.0,Burj Khalifa/Dubai Mall Station,3.5,5200,36.2
+13,downtown_dubai,Downtown Dubai,25.1972,55.2744,DEWA 132/11kV Downtown SS,380,0.60,78.0,Al Safa,5200,4.0,56.0,Burj Khalifa/Dubai Mall Station,4.2,3800,41.2
+17,downtown_dubai,Downtown Dubai,25.1972,55.2744,DEWA 132/11kV Downtown SS,380,0.60,79.0,Al Safa,7400,6.0,64.0,Burj Khalifa/Dubai Mall Station,3.5,6100,40.2
+21,downtown_dubai,Downtown Dubai,25.1972,55.2744,DEWA 132/11kV Downtown SS,380,0.60,72.0,Al Safa,4600,4.0,50.0,Burj Khalifa/Dubai Mall Station,4.5,5200,36.0
+23,downtown_dubai,Downtown Dubai,25.1972,55.2744,DEWA 132/11kV Downtown SS,380,0.60,60.0,Al Safa,2100,4.0,28.0,Burj Khalifa/Dubai Mall Station,6.5,2400,33.5

@@ -1,0 +1,72 @@
+npm warn Unknown env config "devdir". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+Route / is rendering with server caches disabled. Next.js skips Instant Navigation validation for this request, so you won't see its errors or insights. Component Metadata in React DevTools cannot reliably show which parts of the route Next.js can prerender or prefetch at runtime. Learn more: https://nextjs.org/docs/messages/cache-bypass-in-dev
+[browser] A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+https://react.dev/link/hydration-mismatch
+
+  ...
+    <LoadingBoundary name="/" loading={null}>
+      <HTTPAccessFallbackBoundary notFound={{...}} forbidden={undefined} unauthorized={undefined}>
+        <HTTPAccessFallbackErrorBoundary pathname="/" notFound={{...}} forbidden={undefined} unauthorized={undefined} ...>
+          <RedirectBoundary>
+            <RedirectErrorBoundary router={{...}}>
+              <InnerLayoutRouter url="/" tree={[...]} params={{}} renderTree={{...}} segmentPath={[...]} ...>
+                <SegmentViewNode type="page" pagePath="page.tsx">
+                  <SegmentTrieNode>
+                  <ClientPageRoot Component={function CommandCenterPage} serverProvidedParams={null}>
+                    <CommandCenterPage params={Promise} searchParams={Promise}>
+                      <div className="flex h-scr...">
+                        <ROIScorecard>
+                        <main className="grid min-h...">
+                          <section>
+                          <ReceiptStream receipts={[...]} verification={{}} threadId={null} status="NOMINAL">
+                            <aside className="flex h-ful...">
+                              <div className="shrink-0 b...">
+                                <div className="flex items...">
+                                  <div>
+                                  <button
+                                    type="button"
+                                    onClick={function onClick}
+                                    disabled={true}
+                                    title="No receipts to export yet"
+                                    className="inline-flex shrink-0 items-center gap-1.5 rounded-md border px-2.5 py-1..."
+-                                   data-cursor-ref="e1"
+                                  >
+                                ...
+                              ...
+                        <DemoControlBar busy={null} error={null} onClearError={function clearError} ...>
+                          <div className="pointer-ev...">
+                            <div className="pointer-ev...">
+                              <button
+                                type="button"
+                                onClick={function onTrigger}
+                                disabled={false}
+                                className="group flex items-center gap-2 rounded-xl border px-4 py-2.5 text-xs font-bo..."
+-                               data-cursor-ref="e2"
+                              >
+                              <button
+                                type="button"
+                                onClick={function verify}
+                                disabled={false}
+                                className="group flex items-center gap-2 rounded-xl border px-4 py-2.5 text-xs font-bo..."
+-                               data-cursor-ref="e3"
+                              >
+                              <button
+                                type="button"
+                                onClick={function onReset}
+                                disabled={false}
+                                className="group flex items-center gap-2 rounded-xl border px-4 py-2.5 text-xs font-bo..."
+-                               data-cursor-ref="e4"
+                              >
+                        ...
+                ...
+              ...
+ 
